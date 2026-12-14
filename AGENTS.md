@@ -28,3 +28,11 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Portfolio architecture
+- Keep the portfolio as a single-page section composition in the home route; its navigation scrolls to sections rather than pretending they are standalone pages.
+- Keep bilingual copy and client-safe contact validation in src/components/portfolio, outside the route directory, to preserve route splitting and ensure equal translations.
+- Use the validated lang search parameter for server-rendered metadata and save browser language/theme preferences only after hydration to avoid mismatches.
+- Contact submissions compose an encoded WhatsApp link locally and never persist personal details; validate immediately before opening the destination.
+- The typographic portrait panel in the hero is deliberately isolated in portrait-wrap so a supplied real portrait can replace it without changing the hero layout.
+- All poster colors, motion and textures live in src/styles.css; keep essential content visible without animation and respect reduced motion.
