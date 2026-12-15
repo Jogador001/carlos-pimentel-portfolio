@@ -1,4 +1,20 @@
-# Pre-publication security review
+# Security
+
+Security is part of the project design, not a final decoration. This document records what was checked before publication and what still depends on the final hosting/domain.
+
+## Reporting a problem
+
+If you find a security issue, please contact Carlos privately at [danielpimentelcd@gmail.com](mailto:danielpimentelcd@gmail.com) instead of publishing details first.
+
+## Repository hygiene
+
+- Never commit passwords, tokens, API keys, private keys or real `.env` files.
+- Keep secrets in the hosting/platform secret storage, outside public code and browser bundles.
+- `.gitignore` blocks common environment, credential and private-key files.
+- Dependency and GitHub Actions updates are proposed through Dependabot for review.
+- CI runs the test suite and a production build with read-only repository permissions.
+
+## Pre-publication security review
 
 ## Verified in this revision
 - The portfolio contains no contact form, validation/honeypot handler, submission endpoint, personal-data storage or user-account/admin feature.
