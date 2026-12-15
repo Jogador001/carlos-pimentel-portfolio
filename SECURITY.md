@@ -33,4 +33,4 @@ If you find a security issue, please contact Carlos privately at [danielpimentel
 - No application submission/API endpoints remain to rate-limit. Lovable documents automated abuse protection, not a guaranteed DDoS shield or a user-configurable edge limiter. No ad-hoc rate limiter or destructive load test was introduced.
 - WhatsApp and Instagram destinations and link attributes were checked, not message delivery or third-party account availability. Their popups can be blocked by the editor's sandbox; testing from a standalone preview avoids that limitation. No message/email was sent.
 
-The project remains unpublished.
+The project was published on Vercel at https://carlos-pimentel-portfolio.vercel.app after Carlos approved making the repository public and hosting the site. The production pages, security headers, HSTS, direct contacts and 404 responses for `/admin` and `/api/contact` were verified on the deployed site.

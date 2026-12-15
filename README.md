@@ -102,7 +102,7 @@ Detalhes e limites dependentes de hospedagem/domínio estão em [`SECURITY.md`](
 
 ### Status
 
-Projeto em desenvolvimento e ainda **não publicado**. A foto pessoal de Carlos e novas facilidades de acessibilidade para pessoas leigas ou mais velhas estão previstas para uma próxima rodada de ajustes.
+Projeto publicado na Vercel em [carlos-pimentel-portfolio.vercel.app](https://carlos-pimentel-portfolio.vercel.app). A foto pessoal de Carlos e novas facilidades de acessibilidade para pessoas leigas ou mais velhas estão previstas para uma próxima rodada de ajustes.
 
 ### Contato
 
@@ -151,7 +151,7 @@ Then open the local address shown in your terminal.
 
 No passwords, tokens, API keys or real `.env` files belong in this repository. Secrets must stay in the hosting/platform secret storage and out of public code and browser bundles. See [`SECURITY.md`](SECURITY.md) for the current review and hosting-dependent limits.
 
-This project is still in development and **not published yet**.
+This project is published on Vercel at [carlos-pimentel-portfolio.vercel.app](https://carlos-pimentel-portfolio.vercel.app).
 
 ### Contact
 
