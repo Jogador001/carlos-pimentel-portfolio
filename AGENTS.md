@@ -30,9 +30,11 @@ use the editor.
 <!-- LOVABLE:END -->
 
 ## Portfolio architecture
-- Keep the portfolio as a single-page section composition in the home route; its navigation scrolls to sections rather than pretending they are standalone pages.
-- Keep bilingual copy and client-safe contact validation in src/components/portfolio, outside the route directory, to preserve route splitting and ensure equal translations.
+- Keep Home, Projects, Services, About and Contact in distinct file routes, with the persistent PortfolioLayout around its Outlet in __root.tsx so preferences survive navigation.
+- Keep shared bilingual copy, poster content and route metadata in src/components/portfolio, outside the route directory, so route modules remain small.
 - Use the validated lang search parameter for server-rendered metadata and save browser language/theme preferences only after hydration to avoid mismatches.
-- Contact submissions compose an encoded WhatsApp link locally and never persist personal details; validate immediately before opening the destination.
+- Contact is direct links only; do not reintroduce forms, personal-data processing or contact endpoints.
 - The typographic portrait panel in the hero is deliberately isolated in portrait-wrap so a supplied real portrait can replace it without changing the hero layout.
 - All poster colors, motion and textures live in src/styles.css; keep essential content visible without animation and respect reduced motion.
+
+- Set baseline security headers in the server entry on normal and error responses; keep CSP compatible with SSR and preview, and leave HTTPS termination and edge abuse controls to hosting.

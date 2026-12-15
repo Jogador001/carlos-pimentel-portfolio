@@ -1,6 +1,13 @@
 import { createStart, createCsrfMiddleware, createMiddleware } from "@tanstack/react-start";
 
 import { renderErrorPage } from "./lib/error-page";
+import { setResponseHeaders } from "@tanstack/react-start/server";
+import { securityHeaders } from "./lib/security-headers";
+
+const securityMiddleware = createMiddleware().server(async ({ next }) => {
+  setResponseHeaders(new Headers(securityHeaders));
+  return next();
+});
 
 const errorMiddleware = createMiddleware().server(async ({ next }) => {
   try {
@@ -31,5 +38,5 @@ const csrfMiddleware = createCsrfMiddleware({
 // user-managed Supabase project is connected, no middleware here sets Authorization, and the
 // project did not intentionally replace it.
 export const startInstance = createStart(() => ({
-  requestMiddleware: [errorMiddleware, csrfMiddleware],
+  requestMiddleware: [errorMiddleware, csrfMiddleware, securityMiddleware],
 }));
