@@ -410,3 +410,9 @@ button { color: inherit; }
 .project-poster{position:relative;overflow:hidden}
 .project-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .project-poster .poster-meta,.project-poster .poster-label{z-index:2}
+
+
+/* Restore red portrait panel around Carlos photo */
+.portrait-photo-panel{background:#d92323}
+.portrait-photo{inset:18px;width:calc(100% - 36px);height:calc(100% - 36px);border:4px solid #111;image-rendering:auto;filter:contrast(1.08) saturate(.9) brightness(1.03)}
+.portrait-photo-panel::after{inset:18px;background:linear-gradient(180deg,rgba(217,35,35,.18),transparent 38%,transparent 62%,rgba(17,17,17,.72))}
