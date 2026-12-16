@@ -400,3 +400,13 @@ button { color: inherit; }
  .theme-switch,.menu-toggle { min-width:44px; min-height:44px; }
  .language-switch button { min-height:44px; }
 }
+
+/* Photo portrait and Canva project covers */
+.portrait-photo-panel{overflow:hidden}
+.portrait-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 28%;filter:saturate(.82) contrast(1.06)}
+.portrait-photo-panel::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(17,17,17,.42),transparent 34%,transparent 58%,rgba(17,17,17,.78));pointer-events:none}
+.portrait-photo-panel .portrait-top,.portrait-photo-panel .portrait-bottom,.portrait-photo-panel .portrait-side,.portrait-photo-panel .portrait-star{z-index:2}
+.portrait-photo-panel .portrait-top,.portrait-photo-panel .portrait-bottom{color:#fff8ea}
+.project-poster{position:relative;overflow:hidden}
+.project-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.project-poster .poster-meta,.project-poster .poster-label{z-index:2}
